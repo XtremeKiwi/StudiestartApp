@@ -1,0 +1,260 @@
+:root {
+    --white: #FFFFFF;
+    --yellow: #FEF285;
+    --black: #000000;
+}
+
+@font-face {
+    font-family: ZealandDisplay;
+    src: url("./ZealandDisplay-Regular.otf");
+}
+
+* {
+    text-decoration: none;
+    margin: 0;
+    color: var(--white);
+    font-family: K2D;
+    overflow-x: hidden;
+}
+
+h1 {
+    font-family: ZealandDisplay, Arial;
+}
+
+h2 {
+    font-family: ZealandDisplay, Ariel;
+}
+
+body {
+    background-color: var(--black);
+}
+
+
+/* Header plain*/
+.header-background {
+    background-color: var(--yellow);
+    padding: 1rem;
+    text-align: center;
+}
+
+.header-background h1 {
+    color: var(--black);
+    font-size: 4rem;
+}
+
+/* Header Køge */
+.header-background-køge {
+    background-color: var(--yellow);
+    padding: 1rem;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.header-background-køge h1 {
+    color: var(--black);
+    font-size: 4rem;
+}
+
+.header-background-køge p {
+    color: var(--black);
+    font-size: 1.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.header-school-name {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.header-burger-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.køge-dropdown-container {
+    width: 200px;
+    height: auto;
+    background: var(--black);
+    position: absolute;
+    Top: 109px;
+    border-width: 4px;
+    border-color: var(--yellow);
+    border-style: none solid solid;
+    text-align: left;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: var(--white);
+}
+
+.køge-dropdown-container h3 {
+    margin: 0.2rem 0.5rem;
+    font-weight: lighter;
+}
+
+.køge-dropdown-gap {
+    height: 1rem;
+}
+
+/* Footer */
+.footer {
+    padding: 2rem;
+    Margin: auto;
+    height: auto;
+    border-top-style: solid;
+    border-width: 2px;
+    border-color: var(--yellow);
+    display: flex;
+    justify-content: space-evenly;
+    background-color: var(--black);
+}
+
+.footer-contact {
+    margin-bottom: 1rem;
+}
+
+.footer img {
+    height: 16rem;
+    align-items: center;
+}
+
+.footer-ul li {
+    list-style: disc;
+    display: list-item;
+    overflow: visible;
+}
+
+
+/* School options menu */
+.schoolOptionBackground {
+    position: absolute;
+    z-index: -1;
+    height: 1201px;
+    width: 100%
+}
+
+.schoolOptionBackground img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    opacity: 50%
+}
+
+.schoolOptionContainer {
+    margin: auto;
+    width: 80%;
+    height: auto;
+    text-align: center;
+}
+
+.schoolOptionContainer h1 {
+    text-align: center;
+    text-shadow: 2px 2px 2px var(--black);
+    margin: 2rem
+}
+
+.schoolOptionContainer button {
+    width: 100%;
+    padding: 2rem;
+    text-align: center;
+    background-color: var(--yellow);
+    color: var(--black);
+    font-size: 2rem;
+    border-radius: 4px;
+    border-style: none;
+    margin-bottom: 2rem;
+    cursor: pointer;
+}
+/* School Menu */
+
+.school-menu {
+    width: 100%;
+    height: 16rem;
+    border-bottom-style: solid;
+    border-color: var(--yellow);
+    border-width: 2rem;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.school-menu img {
+    position: absolute;
+    object-fit: cover;
+    width: 100%;
+    height: 16rem;
+    z-index: -1
+}
+
+.school-menu-gradient {
+    width: 100%;
+    height: 6rem;
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(to right, rgba(254, 242, 133, 1), rgba(0, 0, 0, 0))
+}
+
+.school-menu-gradient h2 {
+    color: var(--black);
+    margin: 1rem;
+}
+
+/* Page Styling */
+.page-styling {
+    margin: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-styling h1 {
+    margin: 1rem 1rem 2rem 1rem;
+}
+
+.page-styling h2 {
+    margin: 1rem 1rem 2rem 1rem;
+}
+
+.page-styling p {
+    margin: 1rem 1rem 2rem 1rem;
+}
+
+.page-styling button {
+    width: 80%;
+    margin: 0 auto 2rem auto;
+    padding: 2rem;
+    text-align: center;
+    background-color: var(--yellow);
+    color: var(--black);
+    font-size: 2rem;
+    border-radius: 4px;
+    border-style: none;
+    cursor: pointer;
+}
+
+.page-styling a {
+    width: 80%;
+    text-align: center;
+    margin: auto;
+}
+
+
+.page-styling img {
+    width: 80%;
+    margin: auto;
+}
+
+.Studiestartsprogram {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.Studiestartsprogram p {
+    text-align: center;
+}
